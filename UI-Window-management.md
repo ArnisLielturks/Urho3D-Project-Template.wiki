@@ -102,11 +102,11 @@ data["Name"] = "SettingsWindow";
 SendEvent("CloseWindow", data);
 ```
 
-These events will be called by `WindowManager` and it should take care of the rest.
-
 Closing all active windows
 
 C++ and AngelScript
 ```
 SendEvent("CloseAllWindows");
 ```
+
+These events will be called by `WindowManager` and it should take care of the rest.
