@@ -85,19 +85,28 @@ void WindowManager::RegisterAllFactories()
 If everything worked as expected, you can now trigger event to open/close this window
 
 Opening window
+
 C++ and AngelScript
 ```
 VariantMap data;
 data["Name"] = "SettingsWindow";
-SendEvent(MyEvents::E_OPEN_WINDOW, data);
+SendEvent("OpenWindow", data);
 ```
 
 Closing window
+
 C++ and AngelScript
 ```
 VariantMap data;
 data["Name"] = "SettingsWindow";
-SendEvent(MyEvents::E_CLOSE_WINDOW, data);
+SendEvent("CloseWindow", data);
 ```
 
 These events will be called by `WindowManager` and it should take care of the rest.
+
+Closing all active windows
+
+C++ and AngelScript
+```
+SendEvent("CloseAllWindows");
+```
