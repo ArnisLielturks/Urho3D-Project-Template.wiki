@@ -1,7 +1,6 @@
 # How-to
 
 ### TODO:
-* Window management - (game settings, score boards, new game settings, server settings, etc.), switching between different windows, window lifecycle
 * Game pause menu
 * Configuration saving in file
 * List of all the application events
