@@ -2,6 +2,7 @@
 
 ### TODO:
 * Sound manager
+* Input binding
 * Application settings window - sounds, graphics settings
 * Game pause menu
 * List of all the application events
