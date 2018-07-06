@@ -26,7 +26,7 @@ Config file content looks like this:
 	"SoundStereo": true
 }
 ```
-`Urho3DPlayer::LoadConfig()` is the method that loads this file after starting game. To retrieve any values in the code you have to call one of these methods:
+`BaseApplication::LoadConfig()` is the method that loads this file after starting game. To retrieve any values in the code you have to call one of these methods:
 ```
 GetGlobalVar("VSync").GetBool();
 GetGlobalVar("ScreenWidth").GetInt();
