@@ -66,3 +66,33 @@ If everything was succesfull the saved `Data/Config/Config.json` will look like 
 ## Supported config file values
 At the moment config file supports only String, integer, boolean and float values!
 
+## Custom config file loading
+There might be cases where you would like to load custom configuration file for specific mod or addon. You can load custom configuration file in the following way.
+
+C++ and AngelScript
+```
+VariantMap data;
+data["Filepath"] = "Data/Mods/Helpers/Config.json";
+data["Prefix"] = "Debugger_";
+SendEvent("LoadConfig", data);
+```
+
+`LoadConfig` event accepts 2 parameters - Filepath and Prefix
+
+**Filepath** - config file location relative to executable file
+
+**Prefix** - prefix for configuration values
+
+`Data/Mods/Helpers/Config.json` file content:
+```
+{
+    "Developer": "Arnis"
+}
+```
+
+In the sample all the values which will be loaded from the `Data/Mods/Helpers/Config.json` file will be accessible like this:
+
+C++ and AngelScript
+```
+GetGlobalVar("Debugger_Developer").GetString()
+```
