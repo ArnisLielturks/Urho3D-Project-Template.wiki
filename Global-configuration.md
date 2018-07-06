@@ -62,3 +62,7 @@ If everything was succesfull the saved `Data/Config/Config.json` will look like 
 }
 ```
 
+
+## Supported config file values
+At the moment config file supports only String, integer, boolean and float values!
+
