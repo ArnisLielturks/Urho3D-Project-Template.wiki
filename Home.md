@@ -1,6 +1,7 @@
 # How-to
 
 ### TODO:
+* INI config file reading/saving
 * Sound manager
 * Input binding
 * Application settings window - sounds, graphics settings
