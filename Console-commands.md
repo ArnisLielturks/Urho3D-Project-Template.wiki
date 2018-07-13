@@ -40,3 +40,7 @@ void HandleConsoleHelp(StringHash eventType, VariantMap& eventData)
 ```
 
 Console also supports autocomplete which will contain all registered commands!
+
+## CVARS
+You can also rewrite any global configuration parameter via the console, all you have to do is provide it's name as a console command.
+Example: console command `FullScreen` will return it's value. Console command `FullScreen true` or `Fullscreen 1` will set a new value for it.
