@@ -1,3 +1,6 @@
+# Supported formats
+Configuration files can be either in JSON or INI format. JSON file loading is done by inbuilt Urho3D JSON file reading/saving functionality, INI files are processed by https://github.com/carnalis/ConfigManager library (https://discourse.urho3d.io/t/a-more-advanced-ini-parser/1449).
+
 # Global game configuration
 When game is launched a config file located in `Data/Config/config.cfg` is loaded. These values are globally used in the system which can specifiy all sorts of settings that users may want to change and use between game sessions. For instance it can contain all the user configured game settings - shadow quality, texture quality, resolution, sound settings etc.
 
