@@ -109,4 +109,14 @@ C++ and AngelScript
 SendEvent("CloseAllWindows");
 ```
 
+When the window is actually closed via the WindowManager, it will send out `WindowClosed` event with `Name` as a string parameter. You could listen to this event to change your game state accordingly. To see a live example, check the in-game level: https://github.com/ArnisLielturks/Urho3D-Empty-Project/blob/master/Source/Levels/Level.cpp which listens to pause menu close event.
+
+C++ and AngelScript
+```
+void Level::HandleWindowClosed(StringHash eventType, VariantMap& eventData)
+{
+    String windowName = eventData["Name"].GetString();
+}
+```
+
 These events will be called by `WindowManager` and it should take care of the rest.
