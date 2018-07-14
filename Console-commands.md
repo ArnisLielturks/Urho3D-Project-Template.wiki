@@ -44,4 +44,4 @@ Console also supports autocomplete which will contain all registered commands!
 ## CVARS
 You can also rewrite any global configuration parameter via the console, all you have to do is provide it's name as a console command.
 Example: console command `FullScreen` will return it's value. Console command `FullScreen true` or `Fullscreen 1` will set a new value for it.
-Of course changing the variable value itself won't do anything, so when any of the variables are changes, "ConsoleGlobalVariableChanged" event is sent out. It contains 2 parameters - `GlobalVariableName` and `GlobalVariableValue`. Both parameters are strings, but if you would like to get the value in correct format, just call `GetGlobalVar()` function again.
+Of course changing the variable value itself won't do anything, so when any of the variables are changes, `ConsoleGlobalVariableChanged` event is sent out. It contains 2 parameters - `GlobalVariableName` and `GlobalVariableValue`. Both parameters are strings, but if you would like to get the value in correct format, just call `GetGlobalVar()` function again.
