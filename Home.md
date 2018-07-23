@@ -1,6 +1,11 @@
 # How-to
 
 ### TODO:
+* Mouse configuration tab
+* Joystick configuration tab
+* Configuration saving
+* Sound creating for specific node
+* Splitscreen sample (multiple viewports and cameras, different controllers)
 * Application settings window - sounds, graphics settings
 * List of all the application events
 * Helpers mod file with base events and functions
