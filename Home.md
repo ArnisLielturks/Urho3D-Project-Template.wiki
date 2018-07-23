@@ -1,7 +1,6 @@
 # How-to
 
 ### TODO:
-* Sound manager
 * Application settings window - sounds, graphics settings
 * List of all the application events
 * Helpers mod file with base events and functions
