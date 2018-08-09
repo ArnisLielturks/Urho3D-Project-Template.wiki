@@ -9,7 +9,5 @@
 * Graphics quality presets (Low, Normal, Good, Ultra, etc) which are just presets of other video configurations (enable aa, etc)
 * Dynamic cvar menu: Imagine a “Game” settings tab that allows you to select a list of cvars there to display, so some game settings can be easily tweaked by the player (third/first person, help, etc)
 * i18n
-* MOTD: fetch content from API call and render
 * Framerate cap in graphics settings
 * Enable/disable fullscreen
-* Quake-style sure you want to quit?
