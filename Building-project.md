@@ -1,4 +1,7 @@
 # How to build
+### **THIS SAMPLE WORKS WITH THE LATEST CHANGES FROM THE URHO3D REPOSITORY! IT WILL NOT WORK WITH THE 1.7 AND PREVIOUS RELEASES!**
+***
+
 Make sure that the URHO3D_HOME environment variable is set and points to the right directory. Build this the same way how you would build Urho3D engine itself
 
 ## Ubuntu:
