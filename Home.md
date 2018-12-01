@@ -11,3 +11,4 @@
 * i18n
 * Framerate cap in graphics settings
 * Enable/disable fullscreen
+* Add support for LUA mods
