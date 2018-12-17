@@ -15,4 +15,3 @@
 * Map selection when pressing start
 * Config.cfg value loading should be moved to seperate class
 * Compile on Android
-* Multiple achievement displaying updates + sound
