@@ -14,11 +14,11 @@ Application also supports automated achievement displaying. `Data/Config/Achieve
 Example:
 ```
 [
-{
-    "Event": "Released", // Event that we will use for listening "Released" is and UI button event
-    "Image": "Textures/Achievements/button-finger.png", // Achievement image witch will be displayged
-    "Message": "Press UI button 1 time", // Message that will be displayed when this achievement is unlocked
-    "Threshold": 1 // How many times the "Released" event must be called till the achievement is considered unlocked 
-}
+    {
+        "Event": "Released", // Event that we will use for listening "Released" is and UI button event
+        "Image": "Textures/Achievements/button-finger.png", // Achievement image witch will be displayged
+        "Message": "Press UI button 1 time", // Message that will be displayed when this achievement is unlocked
+        "Threshold": 1 // How many times the "Released" event must be called till the achievement is considered unlocked 
+    }
 ]
 ```
