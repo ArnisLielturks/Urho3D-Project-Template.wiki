@@ -13,8 +13,18 @@ cd  build
 make
 ```
 
-
 If everything worked, build/bin directory should contain `EmptyProject` executable.
+
+## Dockerized builds
+
+This sample includes build configuration for the CircleCI and TravisCI services. Both of them utilize the Docker to build the sample. 
+To run the build process simply execute this command in the root folder of this project.
+```
+docker build .
+```
+
+To see the full build process steps, see the `Dockerfile`: https://github.com/ArnisLielturks/Urho3D-Project-Template/blob/master/Dockerfile
+
 
 
 And of course here's the quick preview of how it should look in the end:
