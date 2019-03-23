@@ -12,3 +12,4 @@
 * Config.cfg value loading should be moved to seperate class
 * Seperate control mapping for each controller
 * Semaphore CI setup
+* Headless mode support
