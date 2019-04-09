@@ -72,7 +72,7 @@ if (controls.IsDown(CTRL_FORWARD)) {
 ## Control saving
 All the controls are saved in the `Data/Config/config.cfg` file.
 
-Sample `controls.cfg` content:
+Sample `config.cfg` content:
 ```
 [keyboard]
 Move_forward=119
