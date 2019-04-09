@@ -70,7 +70,7 @@ if (controls.IsDown(CTRL_FORWARD)) {
 ```
 
 ## Control saving
-All the controls are saved in the `Data/Config/controls.cfg` file.
+All the controls are saved in the `Data/Config/config.cfg` file.
 
 Sample `controls.cfg` content:
 ```
