@@ -8,7 +8,6 @@
 * Dynamic cvar menu: Imagine a “Game” settings tab that allows you to select a list of cvars there to display, so some game settings can be easily tweaked by the player (third/first person, help, etc)
 * Miscelaneous settings tab where custom options can be added via global events.
 * Networking sample
-* Map selection when pressing start
 * Config.cfg value loading should be moved to seperate class
 * Seperate control mapping for each controller
 * Semaphore CI setup
